@@ -352,5 +352,17 @@
     "operation_name": "fileSearchStores/kbsyncagentknowledgebase-fapa45j4vgza/upload/operations/connectgooglemeethardwareto-96echp5sqycg",
     "estimated_chunks": 4,
     "hash": "73c4d344388fc5787732edd5dfeedcb21595e2763052ff6736c82d5eb94e7fc1"
+  },
+  "data/markdown/how-to-use-the-25live-app.md": {
+    "file_name": "how-to-use-the-25live-app.md",
+    "operation_name": "fileSearchStores/kbsyncagentknowledgebase-fapa45j4vgza/upload/operations/howtousethe25liveappmd-o33l3k87npxr",
+    "estimated_chunks": 5,
+    "hash": "8fc20943bc0c1414cc45b3d6856d005ee67ace9e75f8b2f3c9f3593f7e71c4b3"
+  },
+  "data/markdown/optisigns-meeting-viewer-for-zoom.md": {
+    "file_name": "optisigns-meeting-viewer-for-zoom.md",
+    "operation_name": "fileSearchStores/kbsyncagentknowledgebase-fapa45j4vgza/upload/operations/optisignsmeetingviewerforzo-kyfj4wxomedh",
+    "estimated_chunks": 6,
+    "hash": "678a8ae04b151967939dfc6c158be8a706de2edf028d21e582d8dec53be2ee2e"
   }
 }

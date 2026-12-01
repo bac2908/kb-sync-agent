@@ -7,6 +7,22 @@
     "hash": "d7ddcf0bd6fbddb1afd79361df5d77b5ed673b56b6174e92ff9baf1106a9e38b",
     "file_path": "data/markdown/how-to-use-youtube-with-optisigns.md"
   },
+  "https://support.optisigns.com/hc/en-us/articles/58092679349907-How-to-Use-the-25Live-App": {
+    "article_id": "58092679349907",
+    "title": "How to Use the 25Live App",
+    "slug": "how-to-use-the-25live-app",
+    "updated_at": "2026-11-30T20:36:41Z",
+    "hash": "8fc20943bc0c1414cc45b3d6856d005ee67ace9e75f8b2f3c9f3593f7e71c4b3",
+    "file_path": "data/markdown/how-to-use-the-25live-app.md"
+  },
+  "https://support.optisigns.com/hc/en-us/articles/57946980891027-OptiSigns-Meeting-Viewer-for-Zoom": {
+    "article_id": "57946980891027",
+    "title": "OptiSigns Meeting Viewer for Zoom",
+    "slug": "optisigns-meeting-viewer-for-zoom",
+    "updated_at": "2026-11-30T17:51:01Z",
+    "hash": "678a8ae04b151967939dfc6c158be8a706de2edf028d21e582d8dec53be2ee2e",
+    "file_path": "data/markdown/optisigns-meeting-viewer-for-zoom.md"
+  },
   "https://support.optisigns.com/hc/en-us/articles/57730354923923-Billing-Purchase-Orders-Invoices-and-Tax-Exemption": {
     "article_id": "57730354923923",
     "title": "Billing: Purchase Orders, Invoices and Tax Exemption",
@@ -59,7 +75,7 @@
     "article_id": "56493703696659",
     "title": "How to Display Datadog Dashboards on OptiSigns",
     "slug": "how-to-display-datadog-dashboards-on-optisigns",
-    "updated_at": "2026-11-25T17:02:49Z",
+    "updated_at": "2026-12-01T04:08:56Z",
     "hash": "ad7a4c3580cb7feb45568608d31c581b8d6715595cd8547a7464c1719e40e1cf",
     "file_path": "data/markdown/how-to-display-datadog-dashboards-on-optisigns.md"
   },
@@ -222,21 +238,5 @@
     "updated_at": "2026-11-25T17:03:31Z",
     "hash": "d286a97c437107bc6a76c06e9ea8777dd5ec1a4c17564706f1a67a4f9462d752",
     "file_path": "data/markdown/connect-microsoft-teams-rooms-to-optisigns-digital-signage.md"
-  },
-  "https://support.optisigns.com/hc/en-us/articles/52113036672403-Room-Integrations-Turn-Your-Meeting-Rooms-into-Digital-Signage": {
-    "article_id": "52113036672403",
-    "title": "Room Integrations: Turn Your Meeting Rooms into Digital Signage",
-    "slug": "room-integrations-turn-your-meeting-rooms-into-digital-signage",
-    "updated_at": "2026-11-25T17:03:33Z",
-    "hash": "22c9d43d304d9bfa6ea93d087224eee17e045cee8ffeb278281d7aa70a3612a3",
-    "file_path": "data/markdown/room-integrations-turn-your-meeting-rooms-into-digital-signage.md"
-  },
-  "https://support.optisigns.com/hc/en-us/articles/52069065128723-Connect-Zoom-Rooms-to-OptiSigns-Digital-Signage": {
-    "article_id": "52069065128723",
-    "title": "Connect Zoom Rooms to OptiSigns Digital Signage",
-    "slug": "connect-zoom-rooms-to-optisigns-digital-signage",
-    "updated_at": "2026-11-25T17:03:35Z",
-    "hash": "ec7e5ebb176e887428a0dd6bf76a1fc0d92626d321a4e50dff3a776963f08161",
-    "file_path": "data/markdown/connect-zoom-rooms-to-optisigns-digital-signage.md"
   }
 }
