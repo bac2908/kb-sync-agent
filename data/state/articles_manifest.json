@@ -7,6 +7,14 @@
     "hash": "d7ddcf0bd6fbddb1afd79361df5d77b5ed673b56b6174e92ff9baf1106a9e38b",
     "file_path": "data/markdown/how-to-use-youtube-with-optisigns.md"
   },
+  "https://support.optisigns.com/hc/en-us/articles/58353855836307-How-to-Use-Trash-to-Restore-Deleted-Content": {
+    "article_id": "58353855836307",
+    "title": "How to Use Trash to Restore Deleted Content",
+    "slug": "how-to-use-trash-to-restore-deleted-content",
+    "updated_at": "2026-12-07T23:06:29Z",
+    "hash": "b868dd654a0d29e5511937b16de83106754d9d2fc0aba159c21cfbb58a779b89",
+    "file_path": "data/markdown/how-to-use-trash-to-restore-deleted-content.md"
+  },
   "https://support.optisigns.com/hc/en-us/articles/58092679349907-How-to-Use-the-25Live-App": {
     "article_id": "58092679349907",
     "title": "How to Use the 25Live App",
@@ -163,8 +171,8 @@
     "article_id": "54095075680275",
     "title": "OptiDev Add-on - Free Trial and Pricing",
     "slug": "optidev-add-on-free-trial-and-pricing",
-    "updated_at": "2026-11-25T18:11:48Z",
-    "hash": "7aea579ad246cd0312d7f607864f3f5927c44699d813d062dfb1cf7cf9993fa8",
+    "updated_at": "2026-12-07T21:27:07Z",
+    "hash": "9b2ea76350dfc33ca6fcaf116cbd550f690669e7014c7b36dcf180655bfa5da9",
     "file_path": "data/markdown/optidev-add-on-free-trial-and-pricing.md"
   },
   "https://support.optisigns.com/hc/en-us/articles/53952018650515-How-to-Display-Databricks-Dashboards-on-OptiSigns": {
@@ -230,13 +238,5 @@
     "updated_at": "2026-11-25T17:03:29Z",
     "hash": "73c4d344388fc5787732edd5dfeedcb21595e2763052ff6736c82d5eb94e7fc1",
     "file_path": "data/markdown/connect-google-meet-hardware-to-optisigns-digital-signage.md"
-  },
-  "https://support.optisigns.com/hc/en-us/articles/52350277262483-Connect-Microsoft-Teams-Rooms-to-OptiSigns-Digital-Signage": {
-    "article_id": "52350277262483",
-    "title": "Connect Microsoft Teams Rooms to OptiSigns Digital Signage",
-    "slug": "connect-microsoft-teams-rooms-to-optisigns-digital-signage",
-    "updated_at": "2026-11-25T17:03:31Z",
-    "hash": "d286a97c437107bc6a76c06e9ea8777dd5ec1a4c17564706f1a67a4f9462d752",
-    "file_path": "data/markdown/connect-microsoft-teams-rooms-to-optisigns-digital-signage.md"
   }
 }
