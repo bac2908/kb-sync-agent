@@ -7,6 +7,38 @@
     "hash": "d7ddcf0bd6fbddb1afd79361df5d77b5ed673b56b6174e92ff9baf1106a9e38b",
     "file_path": "data/markdown/how-to-use-youtube-with-optisigns.md"
   },
+  "https://support.optisigns.com/hc/en-us/articles/59043718910611-Mute-a-Screen-or-Change-Its-Volume": {
+    "article_id": "59043718910611",
+    "title": "Mute a Screen or Change Its Volume",
+    "slug": "mute-a-screen-or-change-its-volume",
+    "updated_at": "2026-12-28T20:16:12Z",
+    "hash": "b550233b1dd5b9132d6f21940509f7bc442d1484af725a99f466eff6ca155b43",
+    "file_path": "data/markdown/mute-a-screen-or-change-its-volume.md"
+  },
+  "https://support.optisigns.com/hc/en-us/articles/59043702015891-Get-a-New-Pairing-Code-for-Your-Screen": {
+    "article_id": "59043702015891",
+    "title": "Get a New Pairing Code for Your Screen",
+    "slug": "get-a-new-pairing-code-for-your-screen",
+    "updated_at": "2026-12-28T20:24:28Z",
+    "hash": "37e8642692235c75c5b48181bd230bb3c5bf869628cbb749ab319ac062af6bdb",
+    "file_path": "data/markdown/get-a-new-pairing-code-for-your-screen.md"
+  },
+  "https://support.optisigns.com/hc/en-us/articles/59043693139603-OptiSigns-Plans-and-Pricing": {
+    "article_id": "59043693139603",
+    "title": "OptiSigns Plans and Pricing",
+    "slug": "optisigns-plans-and-pricing",
+    "updated_at": "2026-12-28T20:08:12Z",
+    "hash": "6f0b48c19c95ca3b07eb2bce9feb52704eb5689d9d8ce087204356a3457a72cd",
+    "file_path": "data/markdown/optisigns-plans-and-pricing.md"
+  },
+  "https://support.optisigns.com/hc/en-us/articles/59039625496211-Forgot-Your-Password-or-Didn-t-Get-the-Reset-Email": {
+    "article_id": "59039625496211",
+    "title": "Forgot Your Password or Didn't Get the Reset Email",
+    "slug": "forgot-your-password-or-didn-t-get-the-reset-email",
+    "updated_at": "2026-12-28T17:10:52Z",
+    "hash": "83991e776935a57ff5e54f9ed565b4a8ae4ff9c4ba5d037f47f46988c05cc5f7",
+    "file_path": "data/markdown/forgot-your-password-or-didn-t-get-the-reset-email.md"
+  },
   "https://support.optisigns.com/hc/en-us/articles/58353855836307-How-to-Use-Trash-to-Restore-Deleted-Content": {
     "article_id": "58353855836307",
     "title": "How to Use Trash to Restore Deleted Content",
@@ -83,8 +115,8 @@
     "article_id": "56493703696659",
     "title": "How to Display Datadog Dashboards on OptiSigns",
     "slug": "how-to-display-datadog-dashboards-on-optisigns",
-    "updated_at": "2026-12-01T04:08:56Z",
-    "hash": "ad7a4c3580cb7feb45568608d31c581b8d6715595cd8547a7464c1719e40e1cf",
+    "updated_at": "2026-12-28T18:18:48Z",
+    "hash": "80380010f0ceeb02a9827b99486149ac6e55c5c498889689be7b780e5fb0e880",
     "file_path": "data/markdown/how-to-display-datadog-dashboards-on-optisigns.md"
   },
   "https://support.optisigns.com/hc/en-us/articles/55906396437523-How-to-Use-the-Weather-Radar-App": {
@@ -147,8 +179,8 @@
     "article_id": "55447693635731",
     "title": "How to Display Grafana Dashboards on OptiSigns",
     "slug": "how-to-display-grafana-dashboards-on-optisigns",
-    "updated_at": "2026-11-25T17:12:48Z",
-    "hash": "91a0075565f62028149a8744204fd5ec9e676462d49296674fcb4057ae01e358",
+    "updated_at": "2026-12-28T18:19:10Z",
+    "hash": "74d29ff30a7033214f043f9322d7f854eee3c2d502754cd8c3702bc6182be6b6",
     "file_path": "data/markdown/how-to-display-grafana-dashboards-on-optisigns.md"
   },
   "https://support.optisigns.com/hc/en-us/articles/55416186918163-How-to-Get-a-Microsoft-Teams-Webhook-URL-for-OptiSigns-Broadcast": {
@@ -187,8 +219,8 @@
     "article_id": "53497007807251",
     "title": "Device Management and Mass Provisioning",
     "slug": "device-management-and-mass-provisioning",
-    "updated_at": "2026-11-25T17:47:47Z",
-    "hash": "62a2d4a16dd4ce8e54838acb32db0b09e52c8f52c7f4fad81c424860bb71041f",
+    "updated_at": "2026-12-28T22:04:49Z",
+    "hash": "d74df3624dedeff51e4f88cf37219cff4457536d78e662f54641bd3f99be276d",
     "file_path": "data/markdown/device-management-and-mass-provisioning.md"
   },
   "https://support.optisigns.com/hc/en-us/articles/53293393593491-Refer-Earn-OptiSigns-Referral-Program": {
@@ -206,37 +238,5 @@
     "updated_at": "2026-11-25T17:17:42Z",
     "hash": "00bd85ae9852c709a43d7d46333b9a261a31892b5f0d4087428a08529d989845",
     "file_path": "data/markdown/what-access-does-optisigns-have-to-my-account-and-devices.md"
-  },
-  "https://support.optisigns.com/hc/en-us/articles/53095698149011-Using-the-Japan-Earthquake-App": {
-    "article_id": "53095698149011",
-    "title": "Using the Japan Earthquake App",
-    "slug": "using-the-japan-earthquake-app",
-    "updated_at": "2026-11-25T17:12:31Z",
-    "hash": "d39386f21184fdfcce7634fb1a25dc13304ea3a84bf94931963b81bc2fcae634",
-    "file_path": "data/markdown/using-the-japan-earthquake-app.md"
-  },
-  "https://support.optisigns.com/hc/en-us/articles/53028011485715-How-to-Display-a-Snowflake-Dashboard-with-OptiSigns": {
-    "article_id": "53028011485715",
-    "title": "How to Display a Snowflake Dashboard with OptiSigns",
-    "slug": "how-to-display-a-snowflake-dashboard-with-optisigns",
-    "updated_at": "2026-11-25T17:03:23Z",
-    "hash": "0b679d23e96d0654eb7942ca62be4ad9826603bd2a4448aef07e2cdeec57ade5",
-    "file_path": "data/markdown/how-to-display-a-snowflake-dashboard-with-optisigns.md"
-  },
-  "https://support.optisigns.com/hc/en-us/articles/52523606879251-OptiSigns-Digital-Signage-App-for-Zoom-Adding-Using-and-Removing-the-App": {
-    "article_id": "52523606879251",
-    "title": "OptiSigns Digital Signage App for Zoom — Adding, Using, and Removing the App",
-    "slug": "optisigns-digital-signage-app-for-zoom-adding-using-and-removing-the-app",
-    "updated_at": "2026-11-25T17:03:27Z",
-    "hash": "df05a9edd24831bbd6af00e8e90b929b17035942f28799d59e33220c879a5ce7",
-    "file_path": "data/markdown/optisigns-digital-signage-app-for-zoom-adding-using-and-removing-the-app.md"
-  },
-  "https://support.optisigns.com/hc/en-us/articles/52412502456083-Connect-Google-Meet-Hardware-to-OptiSigns-Digital-Signage": {
-    "article_id": "52412502456083",
-    "title": "Connect Google Meet Hardware to OptiSigns Digital Signage",
-    "slug": "connect-google-meet-hardware-to-optisigns-digital-signage",
-    "updated_at": "2026-11-25T17:03:29Z",
-    "hash": "73c4d344388fc5787732edd5dfeedcb21595e2763052ff6736c82d5eb94e7fc1",
-    "file_path": "data/markdown/connect-google-meet-hardware-to-optisigns-digital-signage.md"
   }
 }

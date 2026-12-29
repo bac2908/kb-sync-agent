@@ -187,9 +187,9 @@
   },
   "data/markdown/device-management-and-mass-provisioning.md": {
     "file_name": "device-management-and-mass-provisioning.md",
-    "operation_name": "fileSearchStores/kbsyncagentknowledgebase-fapa45j4vgza/upload/operations/devicemanagementandmassprov-hw20usl26o7u",
+    "operation_name": "fileSearchStores/kbsyncagentknowledgebase-fapa45j4vgza/upload/operations/devicemanagementandmassprov-2aupdq7fk9bo",
     "estimated_chunks": 5,
-    "hash": "62a2d4a16dd4ce8e54838acb32db0b09e52c8f52c7f4fad81c424860bb71041f"
+    "hash": "d74df3624dedeff51e4f88cf37219cff4457536d78e662f54641bd3f99be276d"
   },
   "data/markdown/connect-zoom-rooms-to-optisigns-digital-signage.md": {
     "file_name": "connect-zoom-rooms-to-optisigns-digital-signage.md",
@@ -247,9 +247,9 @@
   },
   "data/markdown/how-to-display-grafana-dashboards-on-optisigns.md": {
     "file_name": "how-to-display-grafana-dashboards-on-optisigns.md",
-    "operation_name": "fileSearchStores/kbsyncagentknowledgebase-fapa45j4vgza/upload/operations/howtodisplaygrafanadashboar-06vhf16i8hok",
-    "estimated_chunks": 12,
-    "hash": "91a0075565f62028149a8744204fd5ec9e676462d49296674fcb4057ae01e358"
+    "operation_name": "fileSearchStores/kbsyncagentknowledgebase-fapa45j4vgza/upload/operations/howtodisplaygrafanadashboar-qq4nbal2h8wb",
+    "estimated_chunks": 7,
+    "hash": "74d29ff30a7033214f043f9322d7f854eee3c2d502754cd8c3702bc6182be6b6"
   },
   "data/markdown/using-the-x-social-app-add-on.md": {
     "file_name": "using-the-x-social-app-add-on.md",
@@ -295,9 +295,9 @@
   },
   "data/markdown/how-to-display-datadog-dashboards-on-optisigns.md": {
     "file_name": "how-to-display-datadog-dashboards-on-optisigns.md",
-    "operation_name": "fileSearchStores/kbsyncagentknowledgebase-fapa45j4vgza/upload/operations/howtodisplaydatadogdashboar-4m4lo23nc2py",
+    "operation_name": "fileSearchStores/kbsyncagentknowledgebase-fapa45j4vgza/upload/operations/howtodisplaydatadogdashboar-979y543p2l0o",
     "estimated_chunks": 5,
-    "hash": "ad7a4c3580cb7feb45568608d31c581b8d6715595cd8547a7464c1719e40e1cf"
+    "hash": "80380010f0ceeb02a9827b99486149ac6e55c5c498889689be7b780e5fb0e880"
   },
   "data/markdown/lg-webos-smart-tvs-consumer-grade.md": {
     "file_name": "lg-webos-smart-tvs-consumer-grade.md",
@@ -370,5 +370,29 @@
     "operation_name": "fileSearchStores/kbsyncagentknowledgebase-fapa45j4vgza/upload/operations/howtousetrashtorestoredelet-pntpk6f8517s",
     "estimated_chunks": 3,
     "hash": "b868dd654a0d29e5511937b16de83106754d9d2fc0aba159c21cfbb58a779b89"
+  },
+  "data/markdown/mute-a-screen-or-change-its-volume.md": {
+    "file_name": "mute-a-screen-or-change-its-volume.md",
+    "operation_name": "fileSearchStores/kbsyncagentknowledgebase-fapa45j4vgza/upload/operations/muteascreenorchangeitsvolum-bivvjrkhskqa",
+    "estimated_chunks": 2,
+    "hash": "b550233b1dd5b9132d6f21940509f7bc442d1484af725a99f466eff6ca155b43"
+  },
+  "data/markdown/get-a-new-pairing-code-for-your-screen.md": {
+    "file_name": "get-a-new-pairing-code-for-your-screen.md",
+    "operation_name": "fileSearchStores/kbsyncagentknowledgebase-fapa45j4vgza/upload/operations/getanewpairingcodeforyoursc-5gzidk2dslxv",
+    "estimated_chunks": 2,
+    "hash": "37e8642692235c75c5b48181bd230bb3c5bf869628cbb749ab319ac062af6bdb"
+  },
+  "data/markdown/optisigns-plans-and-pricing.md": {
+    "file_name": "optisigns-plans-and-pricing.md",
+    "operation_name": "fileSearchStores/kbsyncagentknowledgebase-fapa45j4vgza/upload/operations/optisignsplansandpricingmd-kl4xdtyzvuwu",
+    "estimated_chunks": 2,
+    "hash": "6f0b48c19c95ca3b07eb2bce9feb52704eb5689d9d8ce087204356a3457a72cd"
+  },
+  "data/markdown/forgot-your-password-or-didn-t-get-the-reset-email.md": {
+    "file_name": "forgot-your-password-or-didn-t-get-the-reset-email.md",
+    "operation_name": "fileSearchStores/kbsyncagentknowledgebase-fapa45j4vgza/upload/operations/forgotyourpasswordordidntge-jayssxh5z06v",
+    "estimated_chunks": 3,
+    "hash": "83991e776935a57ff5e54f9ed565b4a8ae4ff9c4ba5d037f47f46988c05cc5f7"
   }
 }
