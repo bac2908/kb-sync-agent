@@ -42,43 +42,20 @@ Manifest commit deferred until upload succeeds.
 
 Step 2: Delta summary...
 Articles discovered: 30
-Added: 4
-Updated: 3
-Removed from source: 4
-Skipped: 23
+Added: 0
+Updated: 0
+Removed from source: 0
+Skipped: 30
 
 Step 3: Uploading delta Markdown files to Gemini File Search Store...
-Using existing Gemini file search store: fileSearchStores/kbsyncagentknowledgebase-fapa45j4vgza
-Waiting for Gemini indexing operation: fileSearchStores/kbsyncagentknowledgebase-fapa45j4vgza/upload/operations/muteascreenorchangeitsvolum-bivvjrkhskqa
-Uploaded to Gemini File Search: mute-a-screen-or-change-its-volume.md
-Waiting for Gemini indexing operation: fileSearchStores/kbsyncagentknowledgebase-fapa45j4vgza/upload/operations/getanewpairingcodeforyoursc-5gzidk2dslxv
-Uploaded to Gemini File Search: get-a-new-pairing-code-for-your-screen.md
-Waiting for Gemini indexing operation: fileSearchStores/kbsyncagentknowledgebase-fapa45j4vgza/upload/operations/optisignsplansandpricingmd-kl4xdtyzvuwu
-Uploaded to Gemini File Search: optisigns-plans-and-pricing.md
-Waiting for Gemini indexing operation: fileSearchStores/kbsyncagentknowledgebase-fapa45j4vgza/upload/operations/forgotyourpasswordordidntge-jayssxh5z06v
-Uploaded to Gemini File Search: forgot-your-password-or-didn-t-get-the-reset-email.md
-Waiting for Gemini indexing operation: fileSearchStores/kbsyncagentknowledgebase-fapa45j4vgza/upload/operations/howtodisplaydatadogdashboar-979y543p2l0o
-Uploaded to Gemini File Search: how-to-display-datadog-dashboards-on-optisigns.md
-Waiting for Gemini indexing operation: fileSearchStores/kbsyncagentknowledgebase-fapa45j4vgza/upload/operations/howtodisplaygrafanadashboar-qq4nbal2h8wb
-Uploaded to Gemini File Search: how-to-display-grafana-dashboards-on-optisigns.md
-Waiting for Gemini indexing operation: fileSearchStores/kbsyncagentknowledgebase-fapa45j4vgza/upload/operations/devicemanagementandmassprov-2aupdq7fk9bo
-Uploaded to Gemini File Search: device-management-and-mass-provisioning.md
-
-Gemini upload completed.
-File search store: fileSearchStores/kbsyncagentknowledgebase-fapa45j4vgza
-Markdown files found: 61
-Markdown delta files considered: 7
-Uploaded files: 7
-Skipped files: 0
-Estimated chunks embedded: 26
-Gemini upload manifest: data/state/gemini_upload_manifest.json
+No Markdown delta files to upload to Gemini.
 
 Job completed successfully.
 Articles discovered: 30
-Added: 4
-Updated: 3
-Removed from source: 4
-Skipped: 23
-Uploaded to Gemini: 7
+Added: 0
+Updated: 0
+Removed from source: 0
+Skipped: 30
+Uploaded to Gemini: 0
 Gemini skipped uploads: 0
-Estimated chunks embedded: 26
+Estimated chunks embedded: 0
