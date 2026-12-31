@@ -394,5 +394,11 @@
     "operation_name": "fileSearchStores/kbsyncagentknowledgebase-fapa45j4vgza/upload/operations/forgotyourpasswordordidntge-jayssxh5z06v",
     "estimated_chunks": 3,
     "hash": "83991e776935a57ff5e54f9ed565b4a8ae4ff9c4ba5d037f47f46988c05cc5f7"
+  },
+  "data/markdown/content-approval-with-revue.md": {
+    "file_name": "content-approval-with-revue.md",
+    "operation_name": "fileSearchStores/kbsyncagentknowledgebase-fapa45j4vgza/upload/operations/contentapprovalwithrevuemd-l57ykco4t02e",
+    "estimated_chunks": 1,
+    "hash": "65fde125e3587d3c80787725fe23dd5d7538731e3d10ea9ecfc95e146ced2f0a"
   }
 }

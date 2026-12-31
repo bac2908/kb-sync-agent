@@ -7,6 +7,14 @@
     "hash": "d7ddcf0bd6fbddb1afd79361df5d77b5ed673b56b6174e92ff9baf1106a9e38b",
     "file_path": "data/markdown/how-to-use-youtube-with-optisigns.md"
   },
+  "https://support.optisigns.com/hc/en-us/articles/59128338772755-Content-Approval-with-Revue": {
+    "article_id": "59128338772755",
+    "title": "Content Approval with Revue",
+    "slug": "content-approval-with-revue",
+    "updated_at": "2026-12-30T21:41:27Z",
+    "hash": "65fde125e3587d3c80787725fe23dd5d7538731e3d10ea9ecfc95e146ced2f0a",
+    "file_path": "data/markdown/content-approval-with-revue.md"
+  },
   "https://support.optisigns.com/hc/en-us/articles/59043718910611-Mute-a-Screen-or-Change-Its-Volume": {
     "article_id": "59043718910611",
     "title": "Mute a Screen or Change Its Volume",
@@ -230,13 +238,5 @@
     "updated_at": "2026-11-25T17:16:45Z",
     "hash": "cb328662b2d9983874a6d03397fe2b6ad54895291f872c1886630169e5dbec36",
     "file_path": "data/markdown/refer-earn-optisigns-referral-program.md"
-  },
-  "https://support.optisigns.com/hc/en-us/articles/53216900345875-What-Access-Does-OptiSigns-Have-to-My-Account-and-Devices": {
-    "article_id": "53216900345875",
-    "title": "What Access Does OptiSigns Have to My Account and Devices?",
-    "slug": "what-access-does-optisigns-have-to-my-account-and-devices",
-    "updated_at": "2026-11-25T17:17:42Z",
-    "hash": "00bd85ae9852c709a43d7d46333b9a261a31892b5f0d4087428a08529d989845",
-    "file_path": "data/markdown/what-access-does-optisigns-have-to-my-account-and-devices.md"
   }
 }
